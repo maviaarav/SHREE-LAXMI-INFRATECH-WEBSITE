@@ -1,0 +1,194 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+body{
+    background-color: #F9F9F9;
+}
+.containerHome{
+    display: flex;
+    height: 100vh;
+    width: 100%;
+    margin-top: 20px;
+    justify-content: space-between;
+    background-color: #F9F9F9;
+    gap: 48px;
+}
+.textAreaHome{
+    width: 604px;
+    height: 806px;
+    column-span: 6;
+    padding: 96px 0 96px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: relative;
+    left: 80px;
+}
+.badgeText{
+    width: 225.64px;
+    height: 28px;
+    background-color: #FFDEA5;
+    gap: 8px;
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+}
+
+.badgeImg{
+    width: 16px;
+    height: 16px;
+    margin-left: 8px;
+}
+p1{
+    font-family: 'Courier New', Courier, monospace;
+}
+.mainHeadingTextHome{
+    width: 604px;
+    height: 353px;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 120px;
+    color: #002045;
+}
+.highlights{
+    color: #86A0CD;
+}
+.subHeadingTextHome{
+    width: 604px;
+    height: 94px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #585F69;
+}
+.buttonsLinksHome{
+    display: flex;
+    gap: 16px;
+    width: 390px;
+    height: 80px;
+
+}
+.ContactbuttonLink{
+    width: 176px;
+    height: 58px;
+    background: linear-gradient(180deg, #002045 0%, #1A365D 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+.ServicesbuttonLink{
+    width: 176px;
+    height: 58px;
+    background: linear-gradient(180deg, #FFDEA5 0%, #FFB347 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+.imageAreaHome{
+    width: 604px;
+    height: 806px;
+    position: relative;
+}
+.imageContainerHome{
+    width: 604px;
+    height: 650px;
+    padding: 96px 0 96px 0;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    background-image: url(/src/images/image.png);
+    background-size: cover;
+    right: 80px;
+    top: 60px;
+    border-radius: 8px;
+}
+.stripDescribed{
+    width: 100%;
+    height: 155px;
+    display: flex;
+    background-color: #002045;
+    color: #1A365D;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 48px;
+}
+.components{
+    width: 200px;
+    height: 80px;
+    color: white;
+    display: flex;
+    align-items: left;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 14px;
+    line-height: 40px;
+}
+h2{
+    font-size: 36px;
+    font-weight: 600;
+}
+p{
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+}
+.expertiseHome{
+    width: 100%;
+    height: 609px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 96px;
+    gap: 48px;
+    padding: 0 80px 0 80px;
+}
+.Expertisecomponents{
+    width: 200px;
+    height: 80px;
+    color: white;
+    display: flex;
+    align-items: left;
+    flex-direction: column;
+    justify-content: center;
+    font-size: 14px;
+    line-height: 40px;
+}
+.expertiseComponent{
+    width: 90%;
+    height: auto;
+    display: flex;
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+    margin: auto;
+
+}
+.expertiseItems{
+    width: 337px;
+    height: 100%;
+    color: white;
+    display: flex;
+    align-items: left;
+    background-color: white;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px 30px 10px 26px;
+    font-size: 12px;
+    line-height: 20px;
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.25);
+    color: #002045;
+}
+.icon{
+    width: 50px;
+    height: 50px;
+}
